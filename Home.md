@@ -13,4 +13,4 @@ by DieterichLab.
 
 ## Preparation Workshop
 
-See: [Preparation-Workshop]
+See: [Preparation-Workshop](Preparation-Workshop)

@@ -108,9 +108,7 @@ ECDSA key fingerprint is SHA256:laxPaiuBytyrm26o5sMzI6XsnGRdA3YXXXrYknILAHk.
 Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
 ```
 
-Use the name of your course account as the password.
-
-Make sure that you can connect to the cluster as described above with your course account. Try out some simple commands:
+Use the name of your course account as the password. Make sure that you can connect to the cluster as described above with your course account. Try out some simple commands:
 
 ```
 course01@atlas:~$ ls -a

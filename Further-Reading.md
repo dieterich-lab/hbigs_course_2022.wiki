@@ -2,18 +2,18 @@
 
 Here you can find web pages and research papers on your topic of interest:
 
-## Key points in batches effects
+## Key points in batch effects
 
 > Leek, Jeffrey T., et al. "Tackling the widespread and critical impact of batch effects in high-throughput data." Nature Reviews Genetics 11.10 (2010): 733-739. <https://doi.org/10.1038/nrg2825>
 
-This work highlights the need to measure and potentially correct potential batch effects in high-throughput experiments.
+This work highlights the need to measure and, potentily, correct potential batch effects in high-throughput experiments.
 A hands-on workflow is presented here: <http://jtleek.com/genstats/inst/doc/02_13_batch-effects.html#adjusting-for-batch-effects-with-combat>
 
 ## Best practices for RNA-Seq design and analysis
 
 > Conesa, A., Madrigal, P., Tarazona, S. et al. A survey of best practices for RNA-seq data analysis. Genome Biol 17, 13 (2016). <https://doi.org/10.1186/s13059-016-0881-8>
 
-This seminal review presents the concepts of all steps in the RNA-Seq experiment from a computational perspective.
+This seminal review presents the concepts of all steps in RNA-Seq experiment, from a computational perspective.
 
 ## Exploratory analysis and differential gene expression workflow from gene counts in R
 

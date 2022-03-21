@@ -4,8 +4,9 @@
 
 The aim of this workshop is to give you access to the HPC cluster of DieterichLab. For this purpose you need these:
 
-* WireGuard: A VPN tunnel to access the internal network of DieterichLab.
-* SSH: A secure terminal connection to the servers.
+* WireGuard: A VPN tunnel to access the internal network of DieterichLab
+* SSH: A secure terminal connection to the servers
+* TLS: Dieterich Lab's CA certificate to access the internal web applications
 
 The contact person for this is Harald Wilhelmi <it@dieterichlab.org>, the system administrator for the Dieterichlab computer cluster.
 
@@ -43,7 +44,7 @@ AllowedIPs = 10.250.135.0/24
 
 ***
 
-_--- Start: If you don't have GUI (mostly Linux) ---_
+_--- Start: If you don't have a GUI (mostly Linux) ---_
 
 In case of Linux systems, you may omit the "Address" line, because that is actually part of the network setup. Write a small shell script to do this part of the setup, e.g. start_vpn.sh:
 
@@ -64,7 +65,7 @@ In addition, we write another script to shutdown the VPN tunnel, e.g. start_vpn.
 ip link delete wg0
 ```
 
-_--- End: If you don't have GUI (mostly Linux) ---_
+_--- End: If you don't have a GUI (mostly Linux) ---_
 
 ***
 
@@ -96,6 +97,25 @@ In PuTTY define a session with this parameters:
 
 Go back to Sessions an save all that under a nice name, e.g.: DieterichLab. Now you can double-click the saved session to connect as in the CLI case. From there on everything should work like for the Linux users. WinSCP is used for file transfer. Using it should be trivial if you managed to setup PuTTY.
 
+## TLS
+
+The Dieterich Lab web services use an internal certificate authority (CA). If you access them, your browser will complain that their certificates are invalid. To smoothly work with them, please install that CA's certificate into your trust store. Here is the certificate:
+
+* https://raw.githubusercontent.com/dieterich-lab/hbigs_course_2022/main/DieterichLab_CA.crt
+
+What needs to be done on your system heavily depends on both your operating system and your web browser. On most systems it done today like this:
+
+1. Open your preferred browser.
+2. Open the preferences or settings.
+3. Search for "certificate" and open the certificate management window (Firefox: "View Certificate").
+4. Select the "Authorities" tab.
+5. Use "Import" and select a file you saved the above certificate to.
+6. During the import, allow the certificate to be used for web sites.
+
+If you need detailed instructions, just google for "install certificates (your browser) (your OS)". The instructions from the VMWare people seem to be especially well illustrated, e.g. for Firefox:
+
+* https://docs.vmware.com/en/VMware-Adapter-for-SAP-Landscape-Management/2.0/Installation-and-Administration-Guide-for-VLA-Administrators/GUID-0CED691F-79D3-43A4-B90D-CD97650C13A0.html
+
 ## Testing
 
 ### Just try it
@@ -119,6 +139,12 @@ course01@atlas:~$ exit
 logout
 Connection to cluster.dieterichlab.org closed.
 ```
+
+Finally direct your browser to one of the internal services of dieterichlab.org:
+
+* https://jupyter.dieterichlab.org
+
+The login screen of JupyterHub should open without errors and warnings.
 
 ### If it does not work
 

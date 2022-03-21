@@ -112,7 +112,7 @@ What needs to be done on your system heavily depends on both your operating syst
 5. Use "Import" and select a file you saved the above certificate to.
 6. During the import, allow the certificate to be used for web sites.
 
-If you need detailed instructions, just google for "install certificates <your browser> <your os>". The instructions from the VMWare people seem to be especially well illustrated, e.g. for Firefox:
+If you need detailed instructions, just google for "install certificates (your browser) (your OS)". The instructions from the VMWare people seem to be especially well illustrated, e.g. for Firefox:
 
 * https://docs.vmware.com/en/VMware-Adapter-for-SAP-Landscape-Management/2.0/Installation-and-Administration-Guide-for-VLA-Administrators/GUID-0CED691F-79D3-43A4-B90D-CD97650C13A0.html
 

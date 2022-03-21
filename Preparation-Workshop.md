@@ -4,8 +4,9 @@
 
 The aim of this workshop is to give you access to the HPC cluster of DieterichLab. For this purpose you need these:
 
-* WireGuard: A VPN tunnel to access the internal network of DieterichLab.
-* SSH: A secure terminal connection to the servers.
+* WireGuard: A VPN tunnel to access the internal network of DieterichLab
+* SSH: A secure terminal connection to the servers
+* TLS: Dieterich Lab's CA certificate to access the internal web applications
 
 The contact person for this is Harald Wilhelmi <it@dieterichlab.org>, the system administrator for the Dieterichlab computer cluster.
 

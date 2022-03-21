@@ -97,6 +97,25 @@ In PuTTY define a session with this parameters:
 
 Go back to Sessions an save all that under a nice name, e.g.: DieterichLab. Now you can double-click the saved session to connect as in the CLI case. From there on everything should work like for the Linux users. WinSCP is used for file transfer. Using it should be trivial if you managed to setup PuTTY.
 
+## TLS
+
+The Dieterich Lab web services use an internal certificate authority (CA). If you access them, your browser will complain that their certificates are invalid. To smoothly work with them, please install that CA's certificate into your trust store. Here is the certificate:
+
+* https://raw.githubusercontent.com/dieterich-lab/hbigs_course_2022/main/DieterichLab_CA.crt
+
+What needs to be done on your system heavily depends on both your operating system and your web browser. On most systems it done today like this:
+
+# Open your preferred browser.
+# Open the preferences or settings.
+# Search for "certificate" and open the certificate management window (Firefox: "View Certificate").
+# Select the "Authorities" tab.
+# Use "Import" and select a file you saved the above certificate to.
+# During the import, allow the certificate to be used for web sites.
+
+If you need detailed instructions, just google for "install certificates <your browser> <your os>". The instructions from the VMWare people seem to be especially well illustrated, e.g. for Firefox:
+
+* https://docs.vmware.com/en/VMware-Adapter-for-SAP-Landscape-Management/2.0/Installation-and-Administration-Guide-for-VLA-Administrators/GUID-0CED691F-79D3-43A4-B90D-CD97650C13A0.html
+
 ## Testing
 
 ### Just try it

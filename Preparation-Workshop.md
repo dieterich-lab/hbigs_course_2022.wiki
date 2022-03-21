@@ -44,7 +44,7 @@ AllowedIPs = 10.250.135.0/24
 
 ***
 
-_--- Start: If you don't have GUI (mostly Linux) ---_
+_--- Start: If you don't have a GUI (mostly Linux) ---_
 
 In case of Linux systems, you may omit the "Address" line, because that is actually part of the network setup. Write a small shell script to do this part of the setup, e.g. start_vpn.sh:
 
@@ -65,7 +65,7 @@ In addition, we write another script to shutdown the VPN tunnel, e.g. start_vpn.
 ip link delete wg0
 ```
 
-_--- End: If you don't have GUI (mostly Linux) ---_
+_--- End: If you don't have a GUI (mostly Linux) ---_
 
 ***
 

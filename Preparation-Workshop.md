@@ -105,12 +105,12 @@ The Dieterich Lab web services use an internal certificate authority (CA). If yo
 
 What needs to be done on your system heavily depends on both your operating system and your web browser. On most systems it done today like this:
 
-# Open your preferred browser.
-# Open the preferences or settings.
-# Search for "certificate" and open the certificate management window (Firefox: "View Certificate").
-# Select the "Authorities" tab.
-# Use "Import" and select a file you saved the above certificate to.
-# During the import, allow the certificate to be used for web sites.
+1. Open your preferred browser.
+2. Open the preferences or settings.
+3. Search for "certificate" and open the certificate management window (Firefox: "View Certificate").
+4. Select the "Authorities" tab.
+5. Use "Import" and select a file you saved the above certificate to.
+6. During the import, allow the certificate to be used for web sites.
 
 If you need detailed instructions, just google for "install certificates <your browser> <your os>". The instructions from the VMWare people seem to be especially well illustrated, e.g. for Firefox:
 
@@ -139,6 +139,12 @@ course01@atlas:~$ exit
 logout
 Connection to cluster.dieterichlab.org closed.
 ```
+
+Finally direct your browser to one of the internal services of dieterichlab.org:
+
+* https://jupyter.dieterichlab.org
+
+The login screen of JupyterHub should open without errors and warnings.
 
 ### If it does not work
 

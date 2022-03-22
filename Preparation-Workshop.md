@@ -148,7 +148,7 @@ The login screen of JupyterHub should open without errors and warnings.
 
 ### If it does not work
 
-Maybe a firewall just blocked the tunnel packages. You may try again from a less restrictive network e.g.:
+If you try from elsewhere a firewall may block the tunnel packages. You may try again from a less restrictive network e.g.:
 
 * Your Internet access at home
 * Your cell phone's mobile hot spot

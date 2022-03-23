@@ -91,7 +91,7 @@ Get PuTTY, WinSCP and install both:
 
 In PuTTY define a session with this parameters:
 
-    Hostname: cluster.dietrichlab.org
+    Hostname: cluster.dieterichlab.org
     Port: 22 (Default)
     Connection > Data > auto-login: <your course account>
 
